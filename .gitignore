@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+build/
+dist/
+*.sqlite3
+*.db
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+data/raw/
