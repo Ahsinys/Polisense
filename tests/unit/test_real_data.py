@@ -66,3 +66,17 @@ def test_bad_split_is_rejected(tmp_path):
 def test_inventory_has_four_sources():
     rows = build_inventory()
     assert len(rows) == 4 and all(r["coverage"] for r in rows)
+
+
+def test_training_targets_have_no_missing_values():
+    t = load_training_monthly(f"{PROC}/polisense_training_monthly.csv")
+    assert t["target_food_pct"].notna().all()
+    assert t["target_transport_pct"].notna().all()
+
+
+def test_petrol_has_one_undated_price_and_all_others_positive():
+    p = load_petrol_prices(f"{RAW}/ogra_petrol_prices_final.csv")
+    assert p["effective_date"].is_unique
+    missing = p[p["ms_price"].isna()]
+    assert list(missing["effective_date"].dt.strftime("%Y-%m-%d")) == ["2026-08-11"]
+    assert (p["ms_price"].dropna() > 0).all()
