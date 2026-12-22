@@ -1,0 +1,25 @@
+column,description,unit,source,notes
+month,Month start date,YYYY-MM-DD,master,One row per calendar month
+cpi_base_year,Index base year,text,PBS,2007-08 until 2019-06; 2015-16 from 2019-07
+rebase_break,Base-year break flag,TRUE/FALSE,CPI build,TRUE only on 2019-07
+cpi_general,Urban CPI general index,index,CPI.pdf / review,
+cpi_food,Food & non-alcoholic beverages,index,CPI,
+cpi_transport,Transport group,index,CPI,
+cpi_motor_fuel,Motor fuel item,index,CPI.pdf / Annexure A,
+cpi_alcohol_tobacco,Alcoholic beverages & tobacco,index,CPI,
+cpi_clothing,Clothing & footwear,index,CPI,
+cpi_housing_utilities,"Housing, water, electricity, gas & fuels",index,CPI,
+cpi_furnishing,Furnishing & household equipment,index,CPI,
+cpi_health,Health,index,CPI,
+cpi_communication,Communication,index,CPI,
+cpi_recreation,Recreation & culture,index,CPI,
+cpi_education,Education,index,CPI,
+cpi_restaurants_hotels,Restaurants & hotels,index,CPI,
+cpi_misc,Misc. goods and services,index,CPI,
+cpi_transport_services,Transport services item,index,CPI,
+cpi_motor_vehicles,Motor vehicles item,index,CPI,
+weight_food_pct,Food weight from Urban Table 2,percent,monthly review,Blank if no review for month
+weight_transport_pct,Transport weight from Urban Table 2,percent,monthly review,
+cpi_area,Coverage,text,fixed,Always Urban
+cpi_source,Provenance of CPI values,text,CPI build,cpi_pdf or review_<file>
+cpi_flags,Audit flags for the month,text ;-sep,build_cpi_final,e.g. rebase_month;big_move;motor_fuel_filled_from_review

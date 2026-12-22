@@ -1,0 +1,27 @@
+column,description,unit,formula/source,notes
+month,Calendar month (first day),YYYY-MM-DD,CPI/master month key,One row per month
+year,Calendar year,integer,from month,
+month_of_year,Month number,1-12,from month,
+ms_price_avg_daily,Day-weighted monthly average MS (petrol) price,PKR/litre,master v3 ms_price_avg_daily; validated vs ogra_price_periods,Primary petrol level
+ms_price_day15,MS price in force on the 15th of the month,PKR/litre,master v3 ms_price_day15,"Alternative timing series: PBS collects around mid-month (unverified, check PBS methodology)"
+petrol_pct_lag0,MoM % change of ms_price_avg_daily at t,percent,(x_t/x_(t-1)-1)*100 rounded to 6 decimals; computed on full petrol history from 2018-10 then sliced,Primary petrol feature at lag 0
+petrol_pct_lag1,MoM % change of avg_daily at t-1,percent,shift of petrol_pct_lag0,
+petrol_pct_lag2,MoM % change of avg_daily at t-2,percent,shift of petrol_pct_lag0,
+petrol_day15_pct_lag0,MoM % change of ms_price_day15 at t,percent,same formula on day15 series,Timing alternative
+petrol_day15_pct_lag1,MoM % change of day15 at t-1,percent,shift,
+petrol_day15_pct_lag2,MoM % change of day15 at t-2,percent,shift,
+cpi_transport,Urban CPI Transport index level,index,cpi_monthly_final.csv,Reference level; not a target
+cpi_food,Urban CPI Food index level,index,cpi_monthly_final.csv,Reference level
+cpi_general,Urban CPI General index level,index,cpi_monthly_final.csv,Reference level
+target_transport_pct,MoM % change of cpi_transport at t,percent,(cpi_t/cpi_(t-1)-1)*100; NEVER across 2019-06->2019-07 rebase,BASE-YEAR WARNING: CPI base changes 2007-08->2015-16 between 2019-06 and 2019-07. First valid CPI change is 2019-08 (uses 2019-07 as prior). Do not compute or interpret MoM change across that boundary.
+target_food_pct,MoM % change of cpi_food at t,percent,same rule as transport,Same rebase warning
+target_general_pct,MoM % change of cpi_general at t,percent,same rule; secondary target,Same rebase warning
+ms_n_changes,Count of MS price changes within the month,count,master v3,
+fuel_months_source,How fuel prices were sourced for the month,text,master v3,May be blank
+fuel_carried_flag,Fuel price carried from prior period (gap fill),0/1,master v3,
+fuel_big_jump_flag,Large petrol move flagged in OGRA build,0/1,master v3,
+fuel_intramonth_spike_flag,Intra-month petrol spike flagged,0/1,master v3,
+fuel_gap_month_flag,Month had a fuel data gap,0/1,master v3,
+lag_window_gap_flag,Weak lag window marker,0/1,"1 if any of t,t-1,t-2,t-3 has fuel_gap_month_flag=1 or fuel_carried_flag=1",User may drop or down-weight these rows
+cpi_flags,CPI quality / correction flags for the month,text,cpi_monthly_final / master,May be blank
+split,Chronological train/test assignment,train|test,"n_test=max(12,ceil(0.20*n)); last n_test months = test",No shuffling. Test rows unused for summary stats in this script.

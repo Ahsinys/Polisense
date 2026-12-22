@@ -1,0 +1,10 @@
+month,column,old,new,reason,source
+2026-09-01,cpi_motor_fuel,,496.41,cpi_motor_fuel blank in master_v2; filled from review Annexure A,Monthly-Review-September2026.pdf Annexure A Urban item 76 (current Sep 26)
+2026-08-01,cpi_motor_fuel_next,,496.41,align next-copy with filled cpi_motor_fuel of following month,Monthly-Review-September2026.pdf Annexure A Urban item 76 (current Sep 26)
+2026-10-01,cpi_motor_fuel,,511.3,cpi_motor_fuel blank in master_v2; filled from review Annexure A,Monthly-Review-October2026.pdf Annexure A Urban item 76 (current Oct 26)
+2026-09-01,cpi_motor_fuel_next,,511.3,align next-copy with filled cpi_motor_fuel of following month,Monthly-Review-October2026.pdf Annexure A Urban item 76 (current Oct 26)
+2026-11-01,cpi_motor_fuel,,451.12,cpi_motor_fuel blank in master_v2; filled from review Annexure A,Monthly-Review-November2026.pdf Annexure A Urban item 76 (current Nov 26)
+2026-10-01,cpi_motor_fuel_next,,451.12,align next-copy with filled cpi_motor_fuel of following month,Monthly-Review-November2026.pdf Annexure A Urban item 76 (current Nov 26)
+2026-11-01,cpi_alcohol_tobacco,,436.89,cpi_alcohol_tobacco blank in master_v2; filled from Urban Table 2,Monthly-Review-November2026.pdf Urban Table 2 group 2 (current Nov 26)
+2015-07-01,cpi_furnishing,0.0,213.53,cpi_furnishing was 0 due to OCR glue on Jul 2015 cell; restored from CPI.pdf,CPI.pdf FY2015-16 furnishing row (OCR-glued Jul cell; layout/avg-consistent 213.53)
+2021-07-01,cpi_furnishing,0.0,142.29,cpi_furnishing was 0 due to OCR glue on Jul 2021 cell; restored from CPI.pdf,CPI.pdf FY2021-22 furnishing row OCR 'ena1n4c2e.29' -> 142.29
