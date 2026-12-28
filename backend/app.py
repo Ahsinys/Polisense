@@ -11,6 +11,10 @@ def create_app(config: dict | None = None) -> Flask:
     app.config.update(
         DATABASE=os.environ.get("POLISENSE_DB", "polisense.sqlite3"),
         SECRET_KEY=os.environ.get("POLISENSE_SECRET", "dev-only-change-me"),
+        SESSION_COOKIE_HTTPONLY=True,
+        SESSION_COOKIE_SAMESITE="Lax",
+        # set POLISENSE_ENV=production on the server so the cookie is HTTPS-only
+        SESSION_COOKIE_SECURE=os.environ.get("POLISENSE_ENV") == "production",
     )
     if config:
         app.config.update(config)
@@ -20,6 +24,7 @@ def create_app(config: dict | None = None) -> Flask:
         return jsonify(status="ok")
 
     # Other modules register their blueprints here, one line each, e.g.
-    # from backend.auth import auth_bp; app.register_blueprint(auth_bp)
+    from backend.auth import auth_bp
+    app.register_blueprint(auth_bp)
 
     return app
