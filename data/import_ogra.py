@@ -6,7 +6,7 @@ import csv
 import os
 import sqlite3
 
-from backend.petrol_prices import init_petrol_table, save_petrol_price
+from backend.petrol_prices import fill_end_dates, init_petrol_table, save_petrol_price
 
 CSV_PATH = "data/raw/ogra_petrol_prices_final.csv"
 
@@ -32,6 +32,7 @@ def import_csv(conn: sqlite3.Connection, path: str) -> tuple[int, list[str]]:
                 saved += 1
             except ValueError as exc:
                 rejected.append(f"line {line_no} ({row.get('effective_date')}): {exc}")
+    fill_end_dates(conn)
     return saved, rejected
 
 
