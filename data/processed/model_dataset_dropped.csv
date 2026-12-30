@@ -1,0 +1,11 @@
+month,reason
+2018-10-01,"petrol_pct_lag0, petrol_pct_lag1, petrol_pct_lag2"
+2018-11-01,"petrol_pct_lag1, petrol_pct_lag2"
+2018-12-01,petrol_pct_lag2
+2019-01-01,CPI not on the current base year
+2019-02-01,CPI not on the current base year
+2019-03-01,CPI not on the current base year
+2019-04-01,CPI not on the current base year
+2019-05-01,CPI not on the current base year
+2019-06-01,CPI not on the current base year
+2019-07-01,"pct_transport, pct_food, pct_general"
