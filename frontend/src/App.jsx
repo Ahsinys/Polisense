@@ -27,17 +27,20 @@ export default function App() {
   if (checking) return null;
 
   return (
-    <main>
-      {csrf ? (
-        <section className="card">
-          <h1>Admin panel</h1>
-          <p>You are logged in.</p>
-          {error && <p role="alert">{error}</p>}
-          <button type="button" className="primary" onClick={handleLogout}>Logout</button>
-        </section>
-      ) : (
-        <LoginForm onLoggedIn={setCsrf} />
-      )}
-    </main>
+    <>
+      <header className="topbar">PoliSense</header>
+      <main>
+        {csrf ? (
+          <section className="card">
+            <h1>Admin panel</h1>
+            <p>You are logged in.</p>
+            {error && <p role="alert">{error}</p>}
+            <button type="button" className="primary" onClick={handleLogout}>Logout</button>
+          </section>
+        ) : (
+          <LoginForm onLoggedIn={setCsrf} />
+        )}
+      </main>
+    </>
   );
 }
