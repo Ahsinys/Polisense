@@ -1,0 +1,41 @@
+headline_id,split,source_type,title,source,published_date,policy_type,direction,certainty,value,unit,value_type,from_price,to_price,baseline_price,label_source,label_status
+H001,dev,real,Petrol price likely to fall in Pakistan - GNN | Latest News,GNN | Latest News,2024-08-26,petrol,decrease,proposed_or_rumour,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H005,dev,real,Govt Raised Levy by Rs. 15 Per Liter on Price of Petrol to Deny Relief to Consumers - ProPakistani,ProPakistani,2022-10-16,unsupported,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H006,dev,real,FY24 budget: RRMC recommends cashless purchases at petrol pumps - Business Recorder,Business Recorder,2023-05-26,not_policy,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H014,dev,synthetic,Fuel price: petrol hiked by Rs 10.25,synthetic,2023-04-27,petrol,increase,confirmed,10.25,Rs,change,,,,synthetic_truth,provisional
+H020,dev,real,"Pakistan’s commercial hub paralyzed by protests against fuel prices, electricity bills - Arab News PK",Arab News PK,2023-09-01,not_policy,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H022,dev,real,"Petrol, diesel prices cut for next fortnight amid oil market shifts - Profit by Pakistan Today",Profit by Pakistan Today,2025-02-16,petrol,decrease,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H026,dev,real,Pakistan Plans Some Petrol Subsidies as IMF Talks Drag On - Bloomberg,Bloomberg,2023-03-20,petrol,unclear,proposed_or_rumour,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H027,dev,synthetic,Petrol rates reduced by Rs 7 per litre,synthetic,2023-05-14,petrol,decrease,confirmed,7.0,Rs,change,,,,synthetic_truth,provisional
+H028,dev,synthetic,Fuel update: petrol from Rs 270 to Rs 265,synthetic,2023-11-17,petrol,decrease,confirmed,5.0,Rs,from_to,270.0,265.0,,synthetic_truth,provisional
+H029,dev,real,Latest Petrol Prices in Pakistan – 1 September 2023 - INCPak,INCPak,2023-09-01,petrol,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H031,dev,real,Latest Petrol Prices in Pakistan – 16 November 2022 - INCPak,INCPak,2022-11-15,petrol,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H032,dev,real,"Govt reduces petrol price by Rs10, HSD’s by Rs13.06 per litre - Business Recorder",Business Recorder,2024-09-15,petrol,decrease,confirmed,10.0,Rs,change,,,,claude_draft (not yet reviewed by annotator A),provisional
+H035,dev,real,Pakistan raises petrol price by Rs6.72 amid falling international market rates - Arab News PK,Arab News PK,2022-08-16,petrol,increase,confirmed,6.72,Rs,change,,,,claude_draft (not yet reviewed by annotator A),provisional
+H040,dev,real,"New fuel prices announced: Petrol down, diesel unchanged - Pakistan Observer",Pakistan Observer,2026-06-05,petrol,decrease,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H046,dev,synthetic,Petrol cut from Rs 248 to Rs 260 per litre,synthetic,2023-10-14,petrol,increase,confirmed,12.0,Rs,from_to,248.0,260.0,,synthetic_truth,provisional
+H047,dev,synthetic,LPG cylinder rates hiked across Pakistan,synthetic,2024-09-18,unsupported,unclear,confirmed,,none,none,,,,synthetic_truth,provisional
+H051,dev,real,"Govt increases petrol, diesel prices for next fortnight - Profit by Pakistan Today",Profit by Pakistan Today,2025-01-01,petrol,increase,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H055,dev,real,"Petrol, diesel unchanged as govt skips expected price cuts - Dawn",Dawn,2023-11-01,petrol,unchanged,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H058,dev,real,"Pakistan govt hikes petrol price to Rs458, diesel to Rs520 per litre - Business Recorder",Business Recorder,2026-04-02,petrol,increase,confirmed,458.0,Rs,new_price,,458.0,,claude_draft (not yet reviewed by annotator A),provisional
+H064,dev,synthetic,Petrol price decreased by Rs 8.5 per litre,synthetic,2023-02-01,petrol,decrease,confirmed,8.5,Rs,change,,,,synthetic_truth,provisional
+H067,dev,real,Fuel prices in major economies and neighbouring countries - The Daily Star,The Daily Star,2022-08-06,not_policy,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H069,dev,real,"Pakistan keeps petrol, diesel prices unchanged for next 15 days - Arab News PK",Arab News PK,2023-12-31,petrol,unchanged,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H072,dev,synthetic,Rumour: petrol could be cut by Rs 5,synthetic,2024-07-29,petrol,decrease,proposed_or_rumour,5.0,Rs,change,,,,synthetic_truth,provisional
+H074,dev,real,PM will announce to reduce petrol price in two days: Maryam Nawaz - Dunya News,Dunya News,2022-07-12,petrol,decrease,proposed_or_rumour,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H075,dev,real,PML-N lawmaker falsely claims petrol prices hit PKR 400 a litre in Imran Khan’s tenure - Soch Fact Check,Soch Fact Check,2025-07-13,not_policy,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H077,dev,synthetic,Petrol price fixed at Rs 272.0 per litre,synthetic,2023-05-31,petrol,unclear,confirmed,272.0,Rs,new_price,,272.0,,synthetic_truth,provisional
+H078,dev,synthetic,Petrol will cost Rs 410 a litre from today,synthetic,2023-08-24,petrol,unclear,confirmed,410.0,Rs,new_price,,410.0,,synthetic_truth,provisional
+H086,dev,real,"Increase in power, petrol prices is ‘economic murder’ of people: Bilawal - Dawn",Dawn,2022-01-17,not_policy,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H091,dev,real,Posts falsely claim Pakistan TV channel reported petrol price drop as power crisis bites - AFP Fact Check,AFP Fact Check,2022-07-05,not_policy,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H096,dev,real,"Should Pakistanis expect a cut in petrol, diesel prices for next fortnight? - HUM News English",HUM News English,2024-01-13,petrol,decrease,proposed_or_rumour,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H097,dev,synthetic,Diesel price increased by Rs 8 per litre; petrol unchanged,synthetic,2024-09-01,unsupported,unclear,confirmed,,none,none,,,,synthetic_truth,provisional
+H100,dev,real,Petrol price calculator: Heres how much it will cost you to fill your fuel tank in Pakistan - Geo News,Geo News,2023-01-29,not_policy,unclear,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H101,dev,synthetic,CNG price raised in Punjab stations,synthetic,2024-10-05,unsupported,unclear,confirmed,,none,none,,,,synthetic_truth,provisional
+H103,dev,real,Why Govt Didn’t Reduce Petrol Price in Pakistan? - Pakwheels,Pakwheels,2025-03-17,petrol,unchanged,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H107,dev,synthetic,Motor Spirit up by Rs 15 from midnight,synthetic,2023-03-24,petrol,increase,confirmed,15.0,Rs,change,,,,synthetic_truth,provisional
+H111,dev,synthetic,No change in petrol or motor spirit prices notified,synthetic,2024-06-08,petrol,unchanged,confirmed,,none,none,,,,synthetic_truth,provisional
+H117,dev,synthetic,"Diesel up, petrol unchanged after OGRA meeting",synthetic,2024-11-08,unsupported,unclear,confirmed,,none,none,,,,synthetic_truth,provisional
+H127,dev,real,"Expected petrol prices in Pakistan – August 16, 2024 - Bol News",Bol News,2024-08-16,petrol,unclear,proposed_or_rumour,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H131,dev,real,"Despite Expectations, No Change in Petrol Price in Pakistan - Pakwheels",Pakwheels,2025-04-16,petrol,unchanged,confirmed,,none,none,,,,claude_draft (not yet reviewed by annotator A),provisional
+H133,dev,synthetic,Petrol now at Rs 259.40 per litre after revision,synthetic,2024-04-01,petrol,unclear,confirmed,259.4,Rs,new_price,,259.4,,synthetic_truth,provisional
