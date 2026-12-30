@@ -1,0 +1,141 @@
+headline_id,title,split,prefill_direction,prefill_value_rs,policy_type,direction,certainty,value,unit,value_type,from_price,to_price,baseline_price,notes
+H001,Petrol price likely to fall in Pakistan - GNN | Latest News,dev,,,petrol,decrease,proposed_or_rumour,,none,none,,,,
+H002,Petrol Prices In Pakistan: 1 May 2025 - INCPak,test,decrease,2.0,petrol,unclear,confirmed,,none,none,,,,
+H003,Cabinet may raise petrol price next week,test,,,,,,,,,,,,
+H004,"Petrol, Diesel prices ‘drop’ in Pakistan from June 1; Check latest rates here - Daily Ausaf",test,decrease,4.75,petrol,decrease,confirmed,,none,none,,,,
+H005,Govt Raised Levy by Rs. 15 Per Liter on Price of Petrol to Deny Relief to Consumers - ProPakistani,dev,,,unsupported,unclear,confirmed,,none,none,,,,levy/tax
+H006,FY24 budget: RRMC recommends cashless purchases at petrol pumps - Business Recorder,dev,,,not_policy,unclear,confirmed,,none,none,,,,
+H007,Petrol price unchanged despite oil market swings,test,,,,,,,,,,,,
+H008,OGRA raises petrol by Rs. 14.50 a litre,test,,,,,,,,,,,,
+H009,Latest Petrol Prices in Pakistan – 1 October 2023 - INCPak,test,decrease,7.97,petrol,unclear,confirmed,,none,none,,,,
+H010,Sources say govt considering petrol price increase,test,,,,,,,,,,,,
+H011,Petrol price cut by 14 rupees per litre,test,,,,,,,,,,,,
+H012,Petrol prices push Pakistan back to a donkey cart economy - Firstpost,test,,,not_policy,unclear,confirmed,,none,none,,,,
+H013,Govt changes petrol from Rs 320 to Rs 335.75,test,,,,,,,,,,,,
+H014,Fuel price: petrol hiked by Rs 10.25,dev,,,,,,,,,,,,
+H015,"Govt Keeps Petrol Price Unchanged, Cuts Diesel Prices by Rs 12.84 from Aug 16 - Pakwheels",test,,,unsupported,unclear,confirmed,,none,none,,,,"petrol unchanged, diesel cut"
+H016,OGRA notifies petrol at Rs 298,test,,,,,,,,,,,,
+H017,Countries that sell the cheapest petrol: Check where Pakistan and India rank - CNBC TV18,test,increase,1.0,not_policy,unclear,confirmed,,none,none,,,,other countries
+H018,"Petrol price rises in Pakistan, what are new rates? - Aaj English TV",test,increase,5.38,petrol,increase,confirmed,,none,none,,,,
+H019,OGRA cuts petrol price by Rs 12,test,,,,,,,,,,,,
+H020,"Pakistan’s commercial hub paralyzed by protests against fuel prices, electricity bills - Arab News PK",dev,increase,14.95,not_policy,unclear,confirmed,,none,none,,,,protest
+H021,"HSD price down by Rs3 per litre, petrol rate unchanged for next fortnight - Profit by Pakistan Today",test,,,unsupported,unclear,confirmed,,none,none,,,,"petrol unchanged, HSD down"
+H022,"Petrol, diesel prices cut for next fortnight amid oil market shifts - Profit by Pakistan Today",dev,,,petrol,decrease,confirmed,,none,none,,,,
+H023,Fuel prices may drop amid global market decline - Dawn,test,,,petrol,decrease,proposed_or_rumour,,none,none,,,,generic fuel prices
+H024,Petrol price increased by 5%,test,,,,,,,,,,,,
+H025,"Petrol price cut by Rs4.08, diesel by Rs2.45 per litre - Aaj English TV",test,decrease,4.0,petrol,decrease,confirmed,4.08,Rs,change,,,,diesel Rs2.45 also
+H026,Pakistan Plans Some Petrol Subsidies as IMF Talks Drag On - Bloomberg,dev,,,petrol,unclear,proposed_or_rumour,,none,none,,,,"subsidies, not a price change"
+H027,Petrol rates reduced by Rs 7 per litre,dev,,,,,,,,,,,,
+H028,Fuel update: petrol from Rs 270 to Rs 265,dev,,,,,,,,,,,,
+H029,Latest Petrol Prices in Pakistan – 1 September 2023 - INCPak,dev,increase,14.95,petrol,unclear,confirmed,,none,none,,,,
+H030,Petrol Shortage to Hit Pakistan by Next Week: Refineries - Pakwheels,test,,,not_policy,unclear,confirmed,,none,none,,,,
+H031,Latest Petrol Prices in Pakistan – 16 November 2022 - INCPak,dev,,,petrol,unclear,confirmed,,none,none,,,,
+H032,"Govt reduces petrol price by Rs10, HSD’s by Rs13.06 per litre - Business Recorder",dev,decrease,10.01,petrol,decrease,confirmed,10.0,Rs,change,,,,HSD Rs13.06 also
+H033,Why The Price of Petrol Increased in Indonesia But Not in Malaysia - The Diplomat – Asia-Pacific Current Affairs Magazine,test,,,not_policy,unclear,confirmed,,none,none,,,,Indonesia/Malaysia
+H034,"Journalists label petrol price hike 'unacceptable and brutal', economists call it 'unavoidable adjustment' - Dawn",test,increase,30.03,not_policy,unclear,confirmed,,none,none,,,,reaction piece
+H035,Pakistan raises petrol price by Rs6.72 amid falling international market rates - Arab News PK,dev,increase,6.74,petrol,increase,confirmed,6.72,Rs,change,,,,
+H036,Petrol price increased by Rs 12.50 per litre amid inflation,test,,,,,,,,,,,,
+H037,Petrol pumps strike temporarily deferred but dealers warn of nationwide closure if talks fail - Pakistan Observer,test,,,not_policy,unclear,confirmed,,none,none,,,,dealers strike
+H038,"Cash-strapped Pakistan burns deeper hole in people’s pocket, jacks up petrol price by Rs 10 a litre - Firstpost",test,increase,10.03,petrol,increase,confirmed,10.0,Rs,change,,,,
+H039,"Pakistan announces significant cuts in petrol, diesel prices - Arab News PK",test,decrease,14.01,petrol,decrease,confirmed,,none,none,,,,
+H040,"New fuel prices announced: Petrol down, diesel unchanged - Pakistan Observer",dev,,,petrol,decrease,confirmed,,none,none,,,,diesel unchanged
+H041,"Pakistan govt slashes diesel price by Rs14 per litre, keeps petrol unchanged - Business Recorder",test,,,unsupported,unclear,confirmed,,none,none,,,,"diesel cut, petrol unchanged"
+H042,MS moves from Rs 300.5 to Rs 295,test,,,,,,,,,,,,
+H043,"Petrol price likely to increase slightly, diesel cost to decline - Geo News",test,,,petrol,increase,proposed_or_rumour,,none,none,,,,slightly; diesel to decline
+H044,Petrol Price in Pakistan – January 2023 vs. December 2023 - Pakwheels,test,,,petrol,unclear,confirmed,,none,none,,,,comparison of months
+H045,Petrol price in Pakistan from 1 December: Rs310 per litre - Investify,test,,,petrol,unclear,confirmed,310.0,Rs,new_price,,310.0,,
+H046,Petrol cut from Rs 248 to Rs 260 per litre,dev,,,,,,,,,,,,
+H047,LPG cylinder rates hiked across Pakistan,dev,,,,,,,,,,,,
+H048,Latest Petrol Prices in Pakistan – 16 May 2022 - INCPak,test,,,petrol,unclear,confirmed,,none,none,,,,
+H049,"Petrol Price in Pakistan Reduced by Rs 4, Diesel Price Unchanged - Pakwheels",test,,,petrol,decrease,confirmed,4.0,Rs,change,,,,diesel unchanged
+H050,Govt raises petrol by Rs 2.47 per litre,test,,,,,,,,,,,,
+H051,"Govt increases petrol, diesel prices for next fortnight - Profit by Pakistan Today",dev,,,petrol,increase,confirmed,,none,none,,,,
+H052,Latest Petrol Prices in Pakistan – 1 June 2023 - INCPak,test,decrease,8.03,petrol,unclear,confirmed,,none,none,,,,
+H053,Govt increases petrol price to record high - Dawn,test,increase,17.53,petrol,increase,confirmed,,none,none,,,,to record high
+H054,Petrol price revised from Rs 255 to Rs 262 per litre,test,,,,,,,,,,,,
+H055,"Petrol, diesel unchanged as govt skips expected price cuts - Dawn",dev,,,petrol,unchanged,confirmed,,none,none,,,,diesel also unchanged
+H056,Petrol price may increase by Rs15 in Pakistan - The News International,test,,,petrol,increase,proposed_or_rumour,15.0,Rs,change,,,,
+H057,Pakistanis turn to social media to mine humor from shock of petrol price hike - Arab News PK,test,increase,30.03,not_policy,unclear,confirmed,,none,none,,,,humor about hike
+H058,"Pakistan govt hikes petrol price to Rs458, diesel to Rs520 per litre - Business Recorder",dev,increase,137.24,petrol,increase,confirmed,458.0,Rs,new_price,,458.0,,diesel Rs520 also
+H059,"Petrol, diesel prices jump again: petrol up Rs2.29, HSD Rs1.11 for September 3 - Profit by Pakistan Today",test,increase,1.08,petrol,increase,confirmed,2.29,Rs,change,,,,HSD Rs1.11 also
+H060,Latest Petrol Prices in Pakistan – 16 January 2024 - INCPak,test,decrease,7.99,petrol,unclear,confirmed,,none,none,,,,
+H061,Price of Hi-Octane & Regular Petrol is Almost The Same! - Pakwheels,test,,,not_policy,unclear,confirmed,,none,none,,,,
+H062,Pakistan increases petrol price by Rs13 per liter - Arab News PK,test,increase,13.53,petrol,increase,confirmed,13.0,Rs,change,,,,
+H063,Govt hikes diesel price by Rs11.30 as petrol remains unchanged - Dawn,test,,,unsupported,unclear,confirmed,,none,none,,,,"diesel up, petrol unchanged"
+H064,Petrol price decreased by Rs 8.5 per litre,dev,,,,,,,,,,,,
+H065,Fuel Price Hike Expected as ECC Increases Margins for OMCs and Dealers - Pakwheels,test,,,petrol,increase,proposed_or_rumour,,none,none,,,,generic fuel; margins
+H066,MS to be sold at Rs 305.5 per litre,test,,,,,,,,,,,,
+H067,Fuel prices in major economies and neighbouring countries - The Daily Star,dev,,,not_policy,unclear,confirmed,,none,none,,,,other countries
+H068,Pakistan hikes petrol price by Rs8 per liter for next fortnight - Arab News PK,test,increase,8.13,petrol,increase,confirmed,8.0,Rs,change,,,,
+H069,"Pakistan keeps petrol, diesel prices unchanged for next 15 days - Arab News PK",dev,,,petrol,unchanged,confirmed,,none,none,,,,petrol and diesel unchanged
+H070,Petrol price cut by Rs 3 per litre,test,,,,,,,,,,,,
+H071,Petrol and Diesel Prices Near Rs400: Tax Breakdown Explained - Pakwheels,test,,,not_policy,unclear,confirmed,,none,none,,,,tax explainer
+H072,Rumour: petrol could be cut by Rs 5,dev,,,,,,,,,,,,
+H073,"High-speed diesel price slashed by Rs12.84 to Rs272.99, petrol rate unchanged at Rs264.61 - Profit by Pakistan Today",test,,,unsupported,unclear,confirmed,,none,none,,,,"HSD cut, petrol unchanged at Rs264.61"
+H074,PM will announce to reduce petrol price in two days: Maryam Nawaz - Dunya News,dev,,,petrol,decrease,proposed_or_rumour,,none,none,,,,PM to announce
+H075,PML-N lawmaker falsely claims petrol prices hit PKR 400 a litre in Imran Khan’s tenure - Soch Fact Check,dev,,,not_policy,unclear,confirmed,,none,none,,,,fact check
+H076,Pakistan slashes petrol price by Re1 for next fortnight - Arab News PK,test,decrease,1.0,petrol,decrease,confirmed,1.0,Rs,change,,,,Re1
+H077,Petrol price fixed at Rs 272.0 per litre,dev,,,,,,,,,,,,
+H078,Petrol will cost Rs 410 a litre from today,dev,,,,,,,,,,,,
+H079,"Govt reduces diesel price by Rs7.76, petrol by Rs3.40 per litre - Business Recorder",test,decrease,3.33,petrol,decrease,confirmed,3.4,Rs,change,,,,diesel Rs7.76 also
+H080,"Pakistan changes Petrol pricing Mechanism, Directs refineries to follow new formula - Daily Ausaf",test,decrease,3.33,petrol,unclear,confirmed,,none,none,,,,pricing mechanism change
+H081,Pakistanis feel ‘crushed’ under fuel price hikes as Middle East conflict spirals - Arab News PK,test,,,not_policy,unclear,confirmed,,none,none,,,,feature
+H082,Petrol price in Pakistan jacked up by Rs2.73 per litre - Pakistan Today,test,increase,2.74,petrol,increase,confirmed,2.73,Rs,change,,,,
+H083,"Govt keeps petrol price unchanged, hikes diesel by Rs5 per litre - Geo News",test,,,unsupported,unclear,confirmed,,none,none,,,,"petrol unchanged, diesel up"
+H084,Govt slashes petrol price by Rs4 per litre - The Express Tribune,test,decrease,4.0,petrol,decrease,confirmed,4.0,Rs,change,,,,
+H085,"Govt increases petrol price by Rs1.08, HSD by 51 paisas per litre for Sept 2 - The Express Tribune",test,increase,1.08,petrol,increase,confirmed,1.08,Rs,change,,,,HSD 51 paisas
+H086,"Increase in power, petrol prices is ‘economic murder’ of people: Bilawal - Dawn",dev,increase,3.01,not_policy,unclear,confirmed,,none,none,,,,political comment
+H087,Petrol price increased by Rs 5 per litre,test,,,,,,,,,,,,
+H088,"Revised carbon tax on petrol, diesel takes effect today - The Nation (Pakistan )",test,decrease,1.97,unsupported,unclear,confirmed,,none,none,,,,carbon tax
+H089,"Petrol, diesel prices in Pakistan slashed for second half of November - Daily Pakistan",test,decrease,2.04,petrol,decrease,confirmed,,none,none,,,,
+H090,"Govt expected to reduce petrol, diesel prices again - HUM News English",test,,,petrol,decrease,proposed_or_rumour,,none,none,,,,
+H091,Posts falsely claim Pakistan TV channel reported petrol price drop as power crisis bites - AFP Fact Check,dev,,,not_policy,unclear,confirmed,,none,none,,,,fact check
+H092,Cheaper petrol for the poor - The Express Tribune,test,,,not_policy,unclear,confirmed,,none,none,,,,editorial
+H093,New Petrol Price in Pakistan from 1 March 2026 - Daily Pakistan,test,increase,8.13,petrol,unclear,confirmed,,none,none,,,,
+H094,Pakistan reduces petrol and diesel prices amid favorable global energy market conditions - Arab News PK,test,decrease,5.45,petrol,decrease,confirmed,,none,none,,,,
+H095,"Reliance-bp, Russia's Nayara begin pricing petrol, diesel at market rates - Business Standard",test,,,not_policy,unclear,confirmed,,none,none,,,,India
+H096,"Should Pakistanis expect a cut in petrol, diesel prices for next fortnight? - HUM News English",dev,,,petrol,decrease,proposed_or_rumour,,none,none,,,,question about expected cut
+H097,Diesel price increased by Rs 8 per litre; petrol unchanged,dev,,,,,,,,,,,,
+H098,"Latest petrol, diesel prices in Pakistan from Sept 1 - The News International",test,increase,2.06,petrol,unclear,confirmed,,none,none,,,,
+H099,"Govt hikes petrol by Rs3.26, cuts diesel price by Rs1.01 per litre - Business Recorder",test,decrease,1.49,petrol,increase,confirmed,3.26,Rs,change,,,,diesel cut Rs1.01 also
+H100,Petrol price calculator: Heres how much it will cost you to fill your fuel tank in Pakistan - Geo News,dev,increase,35.0,not_policy,unclear,confirmed,,none,none,,,,calculator
+H101,CNG price raised in Punjab stations,dev,,,,,,,,,,,,
+H102,"Pakistan hikes petrol, diesel prices with no end in sight to Iran war stand-off - Arab News PK",test,increase,6.51,petrol,increase,confirmed,,none,none,,,,
+H103,Why Govt Didn’t Reduce Petrol Price in Pakistan? - Pakwheels,dev,,,petrol,unchanged,confirmed,,none,none,,,,headline implies no cut
+H104,Petrol rates cut by 3.5 percent,test,,,,,,,,,,,,
+H105,"Dar announces 12-rupee cut in petrol, HSD prices - Dawn",test,decrease,12.65,petrol,decrease,confirmed,12.0,Rs,change,,,,12-rupee cut
+H106,"Petrol price slashed by Rs4, HSD’s unchanged - Business Recorder",test,,,petrol,decrease,confirmed,4.0,Rs,change,,,,HSD unchanged
+H107,Motor Spirit up by Rs 15 from midnight,dev,,,,,,,,,,,,
+H108,Petrol price slashed by Rs8.47 per litre for next fortnight - Geo News,test,decrease,8.49,petrol,decrease,confirmed,8.47,Rs,change,,,,
+H109,Electricity tariff up 5% from next billing cycle,test,,,,,,,,,,,,
+H110,"Pakistan cuts petrol price by Rs4, leaves diesel unchanged - Arab News PK",test,,,petrol,decrease,confirmed,4.0,Rs,change,,,,diesel unchanged
+H111,No change in petrol or motor spirit prices notified,dev,,,,,,,,,,,,
+H112,"Another surprise: Govt keeps petrol, diesel prices unchanged - The Express Tribune",test,,,petrol,unchanged,confirmed,,none,none,,,,
+H113,Petrol price in Pakistan expected to drop in next fortnightly review - The News International,test,,,petrol,decrease,proposed_or_rumour,,none,none,,,,
+H114,Petrol Price in Pakistan likely To Increase by Rs. 4 - Pakwheels,test,,,petrol,increase,proposed_or_rumour,4.0,Rs,change,,,,
+H115,Latest Petrol Prices in Pakistan – 1 August 2023 - INCPak,test,increase,19.92,petrol,unclear,confirmed,,none,none,,,,
+H116,Pakistan likely to increase petrol prices further by Rs30 per litre to unlock IMF funding - Daily Times,test,,,petrol,increase,proposed_or_rumour,30.0,Rs,change,,,,
+H117,"Diesel up, petrol unchanged after OGRA meeting",dev,,,,,,,,,,,,
+H118,New petrol rate set to Rs 259,test,,,,,,,,,,,,
+H119,"Petrol up by Rs4.07, diesel by Rs4.04 as govt announces new price hike - The Express Tribune",test,increase,4.12,petrol,increase,confirmed,4.07,Rs,change,,,,diesel Rs4.04 also
+H120,PM Imran Khan turns down hike in petrol price by Rs55.78 per litre - The Nation (Pakistan ),test,,,petrol,unchanged,confirmed,,none,none,,,,Rs55.78 hike turned down by PM
+H121,MS price up by 2%,test,,,,,,,,,,,,
+H122,"Petrol, diesel prices in Pakistan see massive increase - samaa tv",test,increase,4.8,petrol,increase,confirmed,,none,none,,,,
+H123,Petrol price likely to decrease by Rs30 per litre in Pakistan - Daily Pakistan,test,,,petrol,decrease,proposed_or_rumour,30.0,Rs,change,,,,
+H124,"Weekly inflation rises by 0.73% due to food, fuel price hikes - Profit by Pakistan Today",test,,,not_policy,unclear,confirmed,,none,none,,,,weekly inflation
+H125,"No increase in petrol price this fortnight, says OGRA",test,,,,,,,,,,,,
+H126,Afghanistan hit by fuel price hike - Pakistan Observer,test,,,not_policy,unclear,confirmed,,none,none,,,,Afghanistan
+H127,"Expected petrol prices in Pakistan – August 16, 2024 - Bol News",dev,,,petrol,unclear,proposed_or_rumour,,none,none,,,,expected prices
+H128,OGRA shifts petrol from Rs 410 to Rs 399 per litre,test,,,,,,,,,,,,
+H129,"Petrol price rises Rs1.08, diesel up Re0.51 per litre - Business Recorder",test,increase,1.08,petrol,increase,confirmed,1.08,Rs,change,,,,diesel Re0.51 also
+H130,"Govt keeps petrol price unchanged, slashes diesel’s by Rs3 per litre - Business Recorder",test,,,unsupported,unclear,confirmed,,none,none,,,,"petrol unchanged, diesel cut"
+H131,"Despite Expectations, No Change in Petrol Price in Pakistan - Pakwheels",dev,,,petrol,unchanged,confirmed,,none,none,,,,
+H132,Govt proposes petrol hike of Rs 10 per litre,test,,,,,,,,,,,,
+H133,Petrol now at Rs 259.40 per litre after revision,dev,,,,,,,,,,,,
+H134,"Govt keeps petrol price unchanged, reduces HSD’s by Rs3.05 per litre - Business Recorder",test,,,unsupported,unclear,confirmed,,none,none,,,,"petrol unchanged, HSD cut"
+H135,Petrol Price in Pakistan Jumps by Rs3.26 to Rs390.66 per litre - Daily Pakistan,test,decrease,1.49,petrol,increase,confirmed,3.26,Rs,change,,390.66,,new price Rs390.66 also
+H136,"Petrol, Diesel prices in Pakistan set to drop amid lower international rates - Daily Ausaf",test,,,petrol,decrease,proposed_or_rumour,,none,none,,,,set to drop
+H137,Petrol price revised to Rs 340.12 per litre,test,,,,,,,,,,,,
+H138,Govt keeps petrol price unchanged at current rate,test,,,,,,,,,,,,
+H139,LATEST: Here's how much petrol price in Pakistan likely to rise from September 16 - Aik News,test,,,petrol,increase,proposed_or_rumour,,none,none,,,,
+H140,Petrol price unchanged in Pakistan - Geo News,test,,,petrol,unchanged,confirmed,,none,none,,,,

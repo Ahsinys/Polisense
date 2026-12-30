@@ -1,0 +1,46 @@
+PoliSense petrol-headline labelling guide (1 page)
+
+Goal
+  Label whether a headline reports a Pakistan PETROL (Motor Spirit / MS) retail price
+  policy outcome. Do not open links; use the title only. Prefill columns (if shown) are
+  hints from our price file — you may override them.
+
+Fields
+  policy_type
+    petrol       — headline is about petrol / MS / motor spirit price policy in Pakistan
+    unsupported  — only diesel, LPG, CNG, electricity, or other fuels; or petrol explicitly unchanged while another fuel moves
+    not_policy   — not a price-policy claim (opinion, unrelated, joke)
+    Examples: "Petrol hiked by Rs 5" -> petrol; "Diesel up, petrol unchanged" -> unsupported
+
+  direction
+    increase / decrease / unchanged / unclear
+    Examples: "petrol price cut by Rs 8" -> decrease; "petrol price unchanged" -> unchanged
+    If only a new absolute price is given with no prior, use unclear (unless text says hike/cut).
+
+  certainty
+    confirmed           — presented as decided / notified / effective
+    proposed_or_rumour  — proposes, may, considering, sources say, rumour
+    Examples: "OGRA notifies petrol cut" -> confirmed; "Govt proposes petrol hike" -> proposed_or_rumour
+
+  value, unit, value_type
+    unit: Rs | percent | none
+    value_type: change | new_price | from_to | none
+    value: the main number as written (no currency words). For from_to, also fill from_price and to_price.
+    Examples: "increased by Rs 5" -> value=5, unit=Rs, value_type=change
+              "petrol at Rs 272 per litre" -> value=272, unit=Rs, value_type=new_price
+              "from Rs 255 to Rs 262" -> value_type=from_to, from_price=255, to_price=262, value=7 (optional change)
+
+  from_price / to_price / baseline_price
+    Use for from_to or when a baseline ("kept at Rs X") is stated; else leave blank.
+
+  notes — short free text if needed (ambiguity, two amounts, sarcasm).
+
+Special cases
+  "proposes" / "may raise" / rumours -> certainty=proposed_or_rumour (still policy_type=petrol if about petrol).
+  "No increase" / "unchanged" -> direction=unchanged, value_type=none (unless a kept-at price is given).
+  Diesel-only or "Diesel up, petrol unchanged" -> policy_type=unsupported.
+  Two amounts in one title -> pick the petrol change/new price; note the other in notes; if impossible, direction=unclear.
+  Write unclear when the title does not support a confident direction or number.
+
+Do not invent numbers that are not in the title.
+The prefill is a hint from our price data. Ignore it when the headline says otherwise.
