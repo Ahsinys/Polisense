@@ -44,3 +44,46 @@ input:focus-visible, button:focus-visible { outline: 3px solid #5eead4; outline-
   .card { padding: 32px 24px 28px; }
   h1 { font-size: 24px; }
 }
+
+/* US-12 expense form: Figma frame "US-12 Expense Profile" */
+.topbar nav { margin-left: auto; display: flex; gap: 32px; font-size: 14px; font-weight: 500; letter-spacing: 0; }
+.topbar nav a, .topbar nav span { color: #1e293b; text-decoration: none; }
+.expense-page { width: 100%; max-width: 640px; align-self: start; padding: 32px 0; }
+.expense-page h1 { margin: 32px 0; font-size: 32px; }
+.steps { display: flex; align-items: center; gap: 12px; margin: 0; padding: 0; list-style: none; font-size: 14px; color: #64748b; }
+.steps li { display: flex; align-items: center; gap: 10px; }
+.steps li:not(:last-child) { flex: 1; }
+.steps li:not(:last-child)::after { content: ""; flex: 1; height: 2px; background: #e2e8f0; }
+.steps li:first-child::after { background: #cfe3e0; }
+.steps span { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: #e2e8f0; font-weight: 600; }
+.steps li:first-child span { background: #e6f4f1; color: #0f766e; }
+.steps li[aria-current] { color: #0f766e; font-weight: 600; }
+.steps li[aria-current] span { background: #0f766e; color: #fff; }
+.panel { background: #fff; padding: 32px; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 8px 24px rgb(15 23 42 / 0.05); display: flex; flex-direction: column; }
+.average { align-self: flex-end; height: 48px; padding: 0 20px; border: 1px solid #0f766e; border-radius: 8px; background: #fff; color: #0f766e; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; align-items: start; }
+.field label { display: block; margin: 24px 0 8px; }
+.money { display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
+.money input { height: 100%; min-width: 0; padding: 0; border: 0; outline: 0; }
+.money:focus-within { outline: 3px solid #5eead4; outline-offset: 1px; }
+.money:has([aria-invalid="true"]) { border-color: #b42318; }
+small { display: block; margin-top: 8px; font-size: 12px; line-height: 1.5; color: #64748b; }
+.expense-page .primary { width: 100%; margin-top: 28px; }
+[role="status"] { text-align: center; font-size: 14px; }
+.back { display: block; margin: 20px auto 0; border: 0; background: none; color: #0f766e; font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; }
+.privacy { display: flex; gap: 10px; justify-content: center; margin-top: 32px; font-size: 12px; color: #64748b; }
+.privacy svg { flex: none; }
+
+@media (max-width: 600px) {
+  .topbar nav { gap: 20px; }
+  .expense-page { padding: 16px 0; }
+  .expense-page h1 { margin: 24px 0; font-size: 26px; }
+  .steps { gap: 8px; font-size: 11px; }
+  .steps li { flex-direction: column; gap: 6px; }
+  .steps li:not(:last-child) { flex: none; }
+  .steps li:not(:last-child)::after { display: none; }
+  .steps { justify-content: space-between; }
+  .panel { padding: 20px; }
+  .average { width: 100%; }
+  .fields { grid-template-columns: 1fr; }
+}

@@ -26,5 +26,7 @@ def create_app(config: dict | None = None) -> Flask:
     # Other modules register their blueprints here, one line each, e.g.
     from backend.auth import auth_bp
     app.register_blueprint(auth_bp)
+    from backend.defaults import defaults_bp
+    app.register_blueprint(defaults_bp)
 
     return app
