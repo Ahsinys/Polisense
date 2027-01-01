@@ -1,0 +1,165 @@
+{
+  "data_from": "2019-08",
+  "data_to": "2026-11",
+  "months": 88,
+  "max_abs_petrol_change": 42.647924,
+  "note": "Estimated historical association, not a proven cause.",
+  "categories": {
+    "transport": {
+      "alpha": 0.3550619990743735,
+      "beta": 0.4599926564840561,
+      "std_err": 0.018805364420832534,
+      "lag": 0,
+      "controls": [
+        "usd"
+      ],
+      "n_train": 70,
+      "n_test": 18,
+      "train_range": [
+        "2019-08",
+        "2025-05"
+      ],
+      "test_range": [
+        "2025-06",
+        "2026-11"
+      ],
+      "cv_mae_ols": 0.5126245832807631,
+      "cv_mae_huber": 0.5327845059959669,
+      "test": {
+        "r2": 0.8881957201009488,
+        "mae": 1.156525831754448,
+        "rmse": 1.9971965843323793
+      },
+      "baseline_b1": {
+        "r2": 0.0,
+        "mae": 4.298857142857143,
+        "rmse": 5.9729874226024355
+      },
+      "baseline_b2": {
+        "r2": -0.17581201642922228,
+        "mae": 4.638333333333334,
+        "rmse": 6.476800907855667
+      },
+      "test_coverage_80": 0.7222222222222222,
+      "outlier_months": [
+        "2020-07"
+      ],
+      "stress_test": [
+        {
+          "month": "2022-06",
+          "petrol_pct": 42.647924,
+          "actual": 23.51,
+          "predicted": 20.681592134253375,
+          "set": "train"
+        },
+        {
+          "month": "2020-07",
+          "petrol_pct": 27.706303,
+          "actual": 9.34,
+          "predicted": 13.25675493217129,
+          "set": "train"
+        },
+        {
+          "month": "2026-03",
+          "petrol_pct": 21.704363,
+          "actual": 12.14,
+          "predicted": 10.322393082900998,
+          "set": "test"
+        },
+        {
+          "month": "2026-04",
+          "petrol_pct": 20.980417,
+          "actual": 17.04,
+          "predicted": 9.987152241419874,
+          "set": "test"
+        },
+        {
+          "month": "2023-02",
+          "petrol_pct": 19.358412,
+          "actual": 12.26,
+          "predicted": 11.431732751400016,
+          "set": "train"
+        }
+      ],
+      "path": "A"
+    },
+    "food": {
+      "alpha": 1.068807765319096,
+      "beta": 0.015119447564451827,
+      "std_err": 0.03718954742641635,
+      "lag": 2,
+      "controls": [
+        "usd"
+      ],
+      "n_train": 70,
+      "n_test": 18,
+      "train_range": [
+        "2019-08",
+        "2025-05"
+      ],
+      "test_range": [
+        "2025-06",
+        "2026-11"
+      ],
+      "cv_mae_ols": 2.099651914772857,
+      "cv_mae_huber": 2.164851396168205,
+      "test": {
+        "r2": 0.04105827211643287,
+        "mae": 1.523083179728329,
+        "rmse": 1.8485060157144766
+      },
+      "baseline_b1": {
+        "r2": 0.0,
+        "mae": 1.551253968253968,
+        "rmse": 1.8876642881753651
+      },
+      "baseline_b2": {
+        "r2": -1.1648973504773696,
+        "mae": 2.3627777777777776,
+        "rmse": 2.777431867351165
+      },
+      "test_coverage_80": 0.8333333333333334,
+      "outlier_months": [
+        "2024-05"
+      ],
+      "stress_test": [
+        {
+          "month": "2022-08",
+          "petrol_pct": 42.647924,
+          "actual": 1.47,
+          "predicted": 1.8183567862850967,
+          "set": "train"
+        },
+        {
+          "month": "2020-09",
+          "petrol_pct": 27.706303,
+          "actual": 3.5,
+          "predicted": 1.3125513394554307,
+          "set": "train"
+        },
+        {
+          "month": "2026-05",
+          "petrol_pct": 21.704363,
+          "actual": 0.06,
+          "predicted": 1.3781382181794344,
+          "set": "test"
+        },
+        {
+          "month": "2026-06",
+          "petrol_pct": 20.980417,
+          "actual": 1.04,
+          "predicted": 1.3709495275932682,
+          "set": "test"
+        },
+        {
+          "month": "2023-04",
+          "petrol_pct": 19.358412,
+          "actual": 4.03,
+          "predicted": 1.6299507741520614,
+          "set": "train"
+        }
+      ],
+      "path": "C"
+    }
+  }
+}
