@@ -29,4 +29,7 @@ def create_app(config: dict | None = None) -> Flask:
     from backend.defaults import defaults_bp
     app.register_blueprint(defaults_bp)
 
+    from backend.predict import predict_bp
+    app.register_blueprint(predict_bp)
+
     return app
